@@ -1,0 +1,22 @@
+spring.application.name: sso-api
+server:
+  port: 8082
+
+spring:
+  security:
+    oauth2:
+      resource-server:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/dev
+
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, info
+
+
+logging:
+  level:
+    org.springframework.security: DEBUG
